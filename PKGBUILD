@@ -3,8 +3,8 @@
 
 pkgbase=rustman-bin
 pkgname=('rustman-bin' 'rustman-cli-bin')
-_tag=v0.4.1-dev.53
-pkgver=0.4.1dev.53
+_tag=v0.4.1-dev.54
+pkgver=0.4.1dev.54
 pkgrel=1
 arch=('x86_64')
 url='https://github.com/rust-man-org/rustman'
@@ -20,8 +20,8 @@ source=(
   "rustman-${_tag}-LICENSE::https://raw.githubusercontent.com/rust-man-org/rustman/${_tag}/LICENSE"
 )
 sha256sums=(
-  'b72e19dfe3c41699de5f51759977e8030c58f5f5ea35cb2210d398cc975bcf74'
-  '30baa243ee50b97c701d155d28b2518a6b2400404d349ef037aa8ee44dc3a25a'
+  '84b7a13dd05cdd5a6307d3c8dd3034ceb4dcceb858569db59ef50398e91b8818'
+  '1d705bc608c70fc28fb1dd839b66038addc0ef60937c999118fdd68a33aef61e'
   'db76917f96986f1af108c96de2a8512c569ced7c743551d5abf8748890a3d593'
 )
 
